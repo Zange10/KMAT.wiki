@@ -38,6 +38,11 @@ The best found transfer can be stored in a .itin-file (again a custom binary fil
 
 # Good to know
 ## Time
+The time format can be set in the settings tab. There are currently three formats to choose from:
+1. ISO time (ISO8601; Format: YYYY-MM-DD; 1 year = 365 days (365.25 days); 1 day = 24 hours) \
+Use this one only for the real solar system
+2. Kerbal time (Format: YYY-DDD; 1 year = 426 days; 1 day = 6 hours)
+3. ISO-like Kerbal time (Format: YYY-DDD; 1 year = 365 days; 1 day = 24 hours)
 
 ## Celestial System
 
