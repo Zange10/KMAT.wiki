@@ -3,6 +3,6 @@
 ## About this tool
 First and foremost, this tool is a fun learning experience for me and it has been on and off for the past couple of years. I started developing this tool to make my life easier in KSP-RP1. Initially it started out as a rocket launch simulation program for analysis of launchers regarding their capabilities and optimal launch profiles and also included a small calculator for simple dv-transfer estimates (e.g. Hohmann).
 
-After some time I also added a planner for interplanetary transfers and a mission manager for my space missions (because I always forgot what e.g. Ares 3 was supposed to do at Mars) and a mission trajectory planner for mission dv-cost estimates is already planned. There may be tools already available which have similar functionalities, but I wanted to try it myself to learn some stuff.
+After some time I also added a planner for interplanetary transfers and a mission manager for my space missions (because I always forgot what e.g. Ares 3 was supposed to do at Mars) and a mission trajectory planner for mission dv-cost estimates is already planned. There may be tools already available which have similar functionalities, but I wanted to try it myself to learn some stuff (and I learned a lot).
 
 And because most tools for analysis of interplanetary transfers using swing-by maneuvers are either not very efficient or are too constraint, I decided to make at least this part of the tool accessible.
