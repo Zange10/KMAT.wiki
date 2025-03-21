@@ -1,4 +1,4 @@
 ## Installation
 
 ## About this tool
-This tool is supposed to help with planning of missions in Kerbal Space Program. It started out as a rocket launch simulation program for analysis of launchers regarding their capabilities and optimal launch profiles.
+First and foremost, this tool is a fun learning experience for me and it has been on and off for the past couple of years. I started developing this tool to make my life easier in KSP-RP1. Initially it started out as a rocket launch simulation program for analysis of launchers regarding their capabilities and optimal launch profiles and also included a small calculator for simple dv-transfer estimated (e.g. Hohmann).
