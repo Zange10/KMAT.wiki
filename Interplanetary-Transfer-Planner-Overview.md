@@ -8,7 +8,9 @@ The aim of this tool is to be accessible for people who don't have a lot of expe
 * The latest arrival date or the longest travel duration you desire
 * Optionally (but recommended) dv-requirements for the transfer
 
-To get some results, the program is split into three sections, which are described below.
+If you are looking for a helping hand with the planning of efficient interplanetary transfers or you want to get started with interplanetary gravity assists, this might be the tool you are looking for.
+
+To get results, the program is split into three sections, which are described below.
 
 ## Itinerary Calculator
 
