@@ -38,7 +38,7 @@ The best found transfer can be stored in a .itin-file (again a custom binary fil
 
 
 
-# Relevant to know
+# Good to know
 ## Time
 
 ## Celestial System
