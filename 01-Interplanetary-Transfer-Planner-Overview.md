@@ -46,6 +46,11 @@ Use this one only for the real solar system
 2. Kerbal time (Format: YYY-DDD; 1 year = 426 days; 1 day = 6 hours)
 3. ISO-like Kerbal time (Format: YYY-DDD; 1 year = 365 days; 1 day = 24 hours)
 
+## Celestial System
+The celestial systems are stored in the respective subfolder. The program will load every system it can find in there at startup. At the moment you can only import your own celestial by creating a .cfg file for it. The format is important and should be followed:\
+`[NAME OF THE SYSTEM]\n
+stuff`
+
 ## Limitations
 * The calculator only uses 2-body physics - It works quite well, because the solar system is in 99% of the time a 2-body system, but the results should not be taken as a guarantee. The swing-bys are assumed to affect the spacecraft instantaneously in a single point.
 * No deep space maneuvers - Deep space maneuvers introduce at least two more degrees of freedoms to the analysis, making transfers which use the extremely time consuming to determine.
