@@ -10,8 +10,6 @@ The aim of this tool is to be accessible for people who don't have a lot of expe
 
 If you are looking for a helping hand with the planning of efficient interplanetary transfers or you want to get started with interplanetary gravity assists, this might be the tool you are looking for.
 
-To get results, the program is split into three sections, which are described below.
-
 ## Itinerary Calculator
 When you first start the program you will be looking at the view of the Itinerary Calculator (see image below). From this view you will set the parameters for and initiate the analysis:
 1. The celestial system of your transfer. Available systems are loaded on program startup. (More on the handling of celestial systems in the [Celestial System section](https://github.com/Zange10/ksp-ro-tools/wiki/01-Interplanetary-Transfer-Planner-Overview#celestial-system) below.)
