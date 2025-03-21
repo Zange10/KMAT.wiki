@@ -14,9 +14,9 @@ To get results, the program is split into three sections, which are described be
 
 ## Itinerary Calculator
 When you first start the program you will be looking at the view of the Itinerary Calculator (see image below). From this view you will set the parameters for and initiate the analysis:
-1. The celestial system of your transfer. Available systems are loaded on program startup. (More on the handling of celestial systems in the [Celestial System section](https://github.com/Zange10/ksp-ro-tools/wiki/01-Interplanetary-Transfer-Planner-Overview) below.)
+1. The celestial system of your transfer. Available systems are loaded on program startup. (More on the handling of celestial systems in the [Celestial System section](https://github.com/Zange10/ksp-ro-tools/wiki/01-Interplanetary-Transfer-Planner-Overview#celestial-system) below.)
 2. The body from which you plan on departing and the body you want to arrive at.
-3. The time frame and transfer duration limits. These need to be in a specific format (YYYY-MM-DD for Real Solar System time and YYY-DDD for Kerbal time). (More on handling of time and dates in the [Time section](https://github.com/Zange10/ksp-ro-tools/wiki/01-Interplanetary-Transfer-Planner-Overview).)
+3. The time frame and transfer duration limits. These need to be in a specific format (YYYY-MM-DD for Real Solar System time and YYY-DDD for Kerbal time). (More on handling of time and dates in the [Time section](https://github.com/Zange10/ksp-ro-tools/wiki/01-Interplanetary-Transfer-Planner-Overview#time).)
 4. The dv-constraints. The departure dv is the required change in speed you need at departure (duh!) and satellite dv is all the remaining dv-costs. The total is the sum of the departure and satellite dv. It is optional to set them to a lower value, but highly recommended to decrease calculation time and size of the results file. The final transfer type decides whether you have a fly-by at your destination, a capture burn or a circularization burn. The required satellite dv is directly dependent on that selection. (The capture or circularization burn as well as the departure burn are currently set at 100km above the body's atmosphere or, if no atmosphere exists, the body's surface).
 
 ![image](https://github.com/user-attachments/assets/b88c4c13-4651-4f48-8bf5-795931b0aab7)
