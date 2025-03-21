@@ -1,4 +1,14 @@
 # Tool Description
+The interplanetary transfer planner is a tool to give you an overview of transfer windows from a starting planet to a destination planet. In this case, transfer windows do not only include direct transfers from planet A to planet B, but also include transfers using swing-by at other planets as well.
+
+The aim of this tool is to be accessible for people who don't have a lot of experience (if any) with interplanetary transfers using swing-bys. The only aspects of your transfer you really need to know are:
+* The celestial system of your transfer (e.g. solar system or Kerbol system)
+* Your starting and destination planet
+* The time frame in which you want to launch
+* The latest arrival date or the longest travel duration you desire
+* Optionally (but recommended) dv-requirements for the transfer
+
+To get some results, the program is split into three sections, which are described below.
 
 ## Itinerary Calculator
 
