@@ -47,9 +47,32 @@ Use this one only for the real solar system
 3. ISO-like Kerbal time (Format: YYY-DDD; 1 year = 365 days; 1 day = 24 hours)
 
 ## Celestial System
-The celestial systems are stored in the respective subfolder. The program will load every system it can find in there at startup. At the moment you can only import your own celestial by creating a .cfg file for it. The format is important and should be followed:\
-`[NAME OF THE SYSTEM]\n
-stuff`
+The celestial systems are stored in the respective subfolder. The program will load every system it can find in there at startup. At the moment you can only import your own celestial by creating a .cfg file for it. The format is important and should be followed:
+```
+[NAME OF THE SYSTEM]
+system_property = x
+
+[NAME OF CENTRAL BODY]
+body_property = x
+
+[NAME OF CHILD BODY1]
+body_property = x
+
+[NAME OF CHILD BODY2]
+body_property = x
+
+...
+```
+You can look at other system .cfg-files to see which properties are available. Not all properties are required but some are strictly needed for the system to be able to be loaded and for the calculator to create some usable results:
+* For the celestial system:
+  * _number_of_bodies_ (the number of bodies in the system excluding the central body)
+  * _central_body_ (name of central body - this needs to be the same name as the first body)
+* For the bodies:
+  * _gravitational_parameter_
+  * _radius_
+  * The six orbital elements: _semi_major_axis_, _eccentricity_, _inclination_, _raan_, _argument_of_periapsis_ and _true_anomaly_ut0_ (ut0 = t0)
+
+The id is only needed when the _propagation_method_ is set to '_EPHEMERIDES_'. In this case the ephemerides of the planets and celestial bodies of this system are retrieved from [JPL's Horizon API](https://ssd.jpl.nasa.gov/horizons/app.html#/) using their respective IDs. This obviously only works for the real solar system!
 
 ## Limitations
 * The calculator only uses 2-body physics - It works quite well, because the solar system is in 99% of the time a 2-body system, but the results should not be taken as a guarantee. The swing-bys are assumed to affect the spacecraft instantaneously in a single point.
