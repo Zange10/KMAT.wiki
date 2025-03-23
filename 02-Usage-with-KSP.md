@@ -2,6 +2,6 @@ To use the itinerary from this tool, launch on the same date and target an initi
 
 If it becomes too imprecise to target the third or fourth fly-by from your current position, adjust your trajectory after your next fly-by.
 
-For all those masochists who use [Principia](https://github.com/mockingbirdnest/Principia): Principia can target a Periapsis and an inclination for you if you are somewhat close to the target body.
+For all those masochists (I am not excluding myself) who use [Principia](https://github.com/mockingbirdnest/Principia): Principia can target a Periapsis and an inclination for you if you are somewhat close to the target body.
 
 ![tf_plan2](https://github.com/user-attachments/assets/b242aa6d-457b-40b0-9524-e429e43e71e2)
