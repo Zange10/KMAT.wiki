@@ -75,7 +75,7 @@ Use this one only for the real solar system
 3. ISO-like Kerbal time (Format: YYY-DDD; 1 year = 365 days; 1 day = 24 hours)
 
 ## Celestial System
-The celestial systems are stored in the respective subfolder. The program will load every system it can find in there at startup. At the moment you can only import your own celestial by creating a .cfg file for it. The format is important and should be followed:
+The celestial systems are stored in the `Celestial_System` folder. The program will load every system it can find in there at startup. At the moment you can only import your own celestial by creating a .cfg file for it. The format is important and should be followed:
 ```
 [NAME OF THE SYSTEM]
 system_property = x
