@@ -19,7 +19,7 @@ When you first start the program you will be looking at the view of the Itinerar
 
 ![Itin_calc](https://github.com/user-attachments/assets/cb5047b8-a656-4cc0-9be8-9d7909631dc6)
 
-**The time the calculation takes is dependent on how constraint the parameters are set. Meaning the more liberal these constraints are set, the longer the runtime. You can expect runtimes between under a minute to up to a few hours.** The analysis takes longer if it finds more transfer opportunities (this also applies to single departure dates).
+**The time the calculation takes is dependent on how constraint the parameters are set. Meaning the more liberal these constraints are set, the longer the runtime. The initial constraints of the tool are way too high (definitely adjust max arrival date or max travel duration). For $\Delta$ v constraints, use a $\Delta$ v-map as a reference. In general you can expect runtimes between under a minute to up to a few hours.** The analysis takes longer if it finds more transfer opportunities (this also applies to single departure dates).
 
 To end the calculation prematurely, there are two options. If you press the 'End Calculation' button, the program will end the calculation it started and let you save the results it already reached. If you want to stop the analysis immediately, close the program (all results of the current analysis will be lost).
 
