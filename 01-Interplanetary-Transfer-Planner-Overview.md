@@ -100,7 +100,7 @@ You can look at other system .cfg-files to see which properties are available. N
   * _radius_
   * The six orbital elements: _semi_major_axis_, _eccentricity_, _inclination_, _raan_, _argument_of_periapsis_ and _true_anomaly_ut0_ (ut0 = t0)
 
-The id is only needed when the _propagation_method_ is set to '_EPHEMERIDES_'. In this case the ephemerides of the planets and celestial bodies of this system are retrieved from [JPL's Horizon API](https://ssd.jpl.nasa.gov/horizons/app.html#/) using their respective IDs at startup (initial startup might take a few seconds). This obviously only works for the real solar system!
+The _id_ is only needed when the _propagation_method_ is set to '_EPHEMERIDES_'. In this case the ephemerides of the planets and celestial bodies of this system are retrieved from [JPL's Horizon API](https://ssd.jpl.nasa.gov/horizons/app.html#/) using their respective IDs at startup (initial startup might take a few seconds). This obviously only works for the real solar system!
 
 ## Limitations
 * The calculator only uses 2-body physics - It works quite well, because the solar system is in 99% of the time a 2-body system, but the results should not be taken as a guarantee. The swing-bys are assumed to affect the spacecraft instantaneously in a single point.
