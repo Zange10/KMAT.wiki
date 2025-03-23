@@ -1,6 +1,6 @@
 ## Installation
 ### Windows
-Download the .zip-file from the latest release and extract it (to a location of your choice). Now you can run the application using the `KSP-Tools.exe` inside the `bin/` folder. On initial startup you might need to tell windows that this application is save to run.
+Download the .zip-file from the [latest release](https://github.com/Zange10/ksp-ro-tools/releases) and extract it (to a location of your choice). Now you can run the application using the `KSP-Tools.exe` inside the `bin/` folder. On initial startup you might need to tell windows that this application is save to run.
 
 ### Linux
 Download the .tar.gz-file from the latest release and extract it (to a location of your choice). To be able to run, the packages for [GTK3](https://www.gtk.org/docs/installations/linux/) and [SQLite3](https://www.sqlite.org/index.html) need to be installed. You can run the application using the `KSP-Tools` executable inside the `bin/` directory.
