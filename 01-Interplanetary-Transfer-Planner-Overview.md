@@ -93,12 +93,12 @@ body_property = x
 ```
 You can look at other system .cfg-files to see which properties are available. Not all properties are required but some are strictly needed for the system to be able to be loaded and for the calculator to create some usable results:
 * For the celestial system:
-  * _number_of_bodies_ (the number of bodies in the system excluding the central body)
-  * _central_body_ (name of central body - this needs to be the same name as the first body)
+  * `number_of_bodies` (the number of bodies in the system excluding the central body)
+  * `central_body` (name of central body - this needs to be the same name as the first body)
 * For the bodies:
-  * _gravitational_parameter_
-  * _radius_
-  * The six orbital elements: _semi_major_axis_, _eccentricity_, _inclination_, _raan_, _argument_of_periapsis_ and _true_anomaly_ut0_ (ut0 = t0)
+  * `gravitational_parameter`
+  * `radius`
+  * The six orbital elements: `semi_major_axis`, `eccentricity`, `inclination`, `raan`, `argument_of_periapsis` and `true_anomaly_ut0`/`mean_anomaly_ut0` (ut0 = t0; you can choose either true or mean anomaly)
 
 **Solar System using Ephemeris Data:**\
 The _id_ is only needed when the _propagation_method_ is set to '_EPHEMERIDES_'. In this case the ephemerides of the planets and celestial bodies of this system are retrieved from [JPL's Horizon API](https://ssd.jpl.nasa.gov/horizons/app.html#/) using their respective IDs at startup (initial startup might take a few seconds). This obviously only works for the real solar system!
