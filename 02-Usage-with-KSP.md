@@ -4,4 +4,6 @@ If it becomes too imprecise to target the third or fourth fly-by from your curre
 
 For all those masochists (I am not excluding myself) who use [Principia](https://github.com/mockingbirdnest/Principia): Principia can target a Periapsis and an inclination for you if you are somewhat close to the target body.
 
+The given inclination does not take into account axial tilt of the planet. If the amount of axial tilt is low, you can use this as a good reference, if it is high, it might be unusable.
+
 ![tf_plan2](https://github.com/user-attachments/assets/b242aa6d-457b-40b0-9524-e429e43e71e2)
