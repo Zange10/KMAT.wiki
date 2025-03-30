@@ -16,8 +16,10 @@ When you first start the program you will be looking at the view of the Itinerar
 2. The body from which you plan on departing and the body you want to arrive at.
 3. The time frame and transfer duration limits. These need to be in a specific format (YYYY-MM-DD for Real Solar System time and YYY-DDD for Kerbal time). (More on handling of time and dates in the [Time section](https://github.com/Zange10/ksp-ro-tools/wiki/01-Interplanetary-Transfer-Planner-Overview#time).)
 4. The $\Delta$ v-constraints. The departure $\Delta$ v is the required change in speed you need at departure (duh!) and satellite $\Delta$ v is all the remaining $\Delta$ v-costs. The total is the sum of the departure and satellite $\Delta$ v. It is optional to set them to a lower value, but highly recommended to decrease calculation time and size of the results file. The final transfer type decides whether you have a fly-by at your destination, a capture burn or a circularization burn. The required satellite $\Delta$ v is directly dependent on that selection. (The capture or circularization burn as well as the departure burn are currently set at 50km above the body's atmosphere or, if no atmosphere exists, the body's surface).
+5. Select the bodies that may be part of the itinerary.
+6. Get reference values for $\Delta$ v-costs and transfer duration in the form of a Hohmann transfer from departure to arrival body (assuming bodies' orbits as circular).
 
-![Itin_calc](https://github.com/user-attachments/assets/cb5047b8-a656-4cc0-9be8-9d7909631dc6)
+![Itin_calc](https://github.com/user-attachments/assets/5de2ff83-5a5d-480b-9285-50dd6753d130)
 
 **The time the calculation takes is dependent on how constraint the parameters are set. Meaning the more liberal these constraints are set, the longer the runtime. The initial constraints of the tool are way too high (definitely adjust max arrival date or max travel duration). For $\Delta$ v constraints, use a $\Delta$ v-map as a reference. In general you can expect runtimes between under a minute to up to a few hours.** The analysis takes longer if it finds more transfer opportunities (this also applies to single departure dates).
 
@@ -25,7 +27,13 @@ To end the calculation prematurely, there are two options. If you press the 'End
 
 When the analysis is finished and if it found any transfers, you will then have the option to save the results in a .itins-file. This file is needed for the next step. If you do not save the results, they will be lost. (This is a binary file with its own format.)
 
-(The analysis will btw use every CPU-Juice from every core it can get. This is expected, but can slow down the PC.)
+(The analysis will btw use every CPU-Juice from every core it can get. This is expected, but should not slow down the PC considerably.)
+
+## Sequence Calculator
+The same as the Itinerary Calculator with the difference that a fixed sequence of fly-bys will be set (in the marked area). The remaining functionalities are the same as the ones in the Itinerary Calculator. **Using the Sequence Calculator instead of the Itinerary Calculator is considerably faster. Use this one if a sequence of fly-bys** (e.g. the Voyager itinerary) **is already known.**
+
+![seq_calc](https://github.com/user-attachments/assets/832d278e-0d78-4571-98d2-9cb75ca601ed)
+
 
 ## Porkchop Analyzer
 In the porkchop analyzer (you probably won't analyze actual porkchop plots but I am bad at naming stuff) you will analyze the results from the Itinerary Calculator. For that, you load (1) the .itins-file and the analyzer will visualize the determined transfers by putting them on a plot (2) transfer duration against departure date with the required $\Delta$ v-costs being visualized as colors (cyan = good, pink = bad).
